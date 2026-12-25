@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>墨页 · InkPage Reader</title>
+<style>
+:root{color-scheme:light dark;--paper:#faf8f1;--ink:#242f30;--accent:#176354;--muted:#535f60;--rule:#c5cdc4}
+@media(prefers-color-scheme:dark){:root{--paper:#16201f;--ink:#efefe4;--muted:#bacac6;--accent:#9bdebf;--rule:#405854}}
+*{box-sizing:border-box}body{margin:auto;max-width:47rem;padding:0 clamp(22px,5vw,48px);font:1rem/1.9 system-ui,sans-serif;color:var(--ink);background:var(--paper);overflow-wrap:anywhere}
+header,footer,nav{display:flex;gap:1rem;align-items:center;flex-wrap:wrap}header,footer{justify-content:space-between;padding:1.55rem 0;border-bottom:1px solid var(--rule)}
+header a,footer a{text-decoration:none}a{color:var(--accent);text-underline-offset:.25em}a:hover,[aria-current]{text-decoration:underline}
+.brand{font:bold 1.27rem Georgia,serif;display:flex;align-items:center;gap:.65rem}.brand:before{content:"";height:1.45rem;width:.92rem;background:currentColor;clip-path:polygon(0 0,100% 0,100% 100%,50% 72%,0 100%)}
+main{padding:clamp(2.2rem,8vw,4.7rem) 0}h1,h2{font-family:Georgia,"Songti SC","SimSun",serif;line-height:1.35}h1{font-size:clamp(2.1rem,8vw,3.7rem);letter-spacing:.06em;margin:0 0 1rem}h2{font-size:1.29rem;margin:2.1rem 0 .55rem}p{margin:0;color:var(--muted)}.lead{font-size:1.17rem;line-height:1.8;color:var(--ink);margin-bottom:2.7rem}
+footer{border-top:1px solid var(--rule);border-bottom:0;font-size:.88rem;color:var(--muted);padding-bottom:3rem}nav{font-size:.93rem}
+</style>
+</head>
+<body>
+<header><a class="brand" href="https://yuanyuxuan988-maker.github.io/inkpage-info/">InkPage Reader</a>
+<nav aria-label="主导航"><a href="https://yuanyuxuan988-maker.github.io/inkpage-info/" aria-current="page">首页</a><a href="https://yuanyuxuan988-maker.github.io/inkpage-info/privacy.html">隐私政策</a><a href="https://yuanyuxuan988-maker.github.io/inkpage-info/terms.html">使用条款</a></nav></header>
+<main>
+<h1>墨页</h1>
+<p class="lead">在 Android 上阅读 EPUB 和 TXT。把书放进自己的书架，按习惯调整排版，在上次停下的地方接着读。</p>
+<h2>从本机开始</h2>
+<p>通过系统文件选择器导入电子书。墨页在设备上整理书架，保存阅读进度、书签和笔记。阅读本地书籍无需登录 Google。</p>
+<h2>从 Google 云盘选书</h2>
+<p>如果你已经有指定书库的访问权限，可以在「云盘」中连接 Google 账号，按目录查找作品，点选要读的分卷。下载完成后，随时可以从书架离线打开。</p>
+<h2>为什么需要只读权限</h2>
+<p>为了列出已有目录及其中的文件并按需下载，墨页会申请查看和下载整个 Google 云盘的只读权限。应用的浏览范围限定在预设书库及其子目录。云端原件和共享设置保持不变。你也可以跳过授权，使用「从系统选书」逐本导入。</p>
+</main>
+<footer><span>墨页 · InkPage Reader</span><span>更新于 2026 年 12 月 25 日</span></footer>
+</body></html>
